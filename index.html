@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPHSD Molino College of Computer Studies</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>College of Computer Studies</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#programs" class="nav-link">Programs</a></li>
+                <li><a href="#faculty" class="nav-link">Faculty</a></li>
+                <li><a href="#announcements" class="nav-link">Announcements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Welcome to the College of Computer Studies</h1>
+                <p>Empowering the next generation of technology leaders and innovators</p>
+                <a href="#programs" class="btn-primary">Explore Programs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About the College</h2>
+            <div class="about-content">
+                <p>The College of Computer Studies is dedicated to providing world-class education in computing and technology. Our mission is to develop competent, ethical, and innovative IT professionals who can contribute to the advancement of society through technology.</p>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Our Vision</h3>
+                        <p>To be a leading institution in computer science education, recognized for excellence in teaching, research, and community engagement.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Our Mission</h3>
+                        <p>To provide quality education that prepares students for successful careers in the ever-evolving field of information technology.</p>
+                    </div>
+                    <div class="about-card">
+                        <h3>Core Values</h3>
+                        <p>Excellence, Innovation, Integrity, Collaboration, and Continuous Learning guide everything we do.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section">
+        <div class="container">
+            <h2>Academic Programs</h2>
+            <p class="section-subtitle">Explore our comprehensive range of degree programs</p>
+            
+            <div class="programs-container">
+                <!-- Program 1 -->
+                <div class="program-card">
+                    <h3>Bachelor of Science in Computer Science Major in Data Science</h3>
+                    <p class="program-duration">4 Years</p>
+                    <button class="program-toggle">View Details</button>
+                    <div class="program-details">
+                        <div class="tabs">
+                            <button class="tab-btn active" data-tab="overview-cs">Overview</button>
+                            <button class="tab-btn" data-tab="curriculum-cs">Curriculum</button>
+                            <button class="tab-btn" data-tab="careers-cs">Careers</button>
+                        </div>
+                        <div class="tab-content active" id="overview-cs">
+                            <p>A comprehensive program focusing on data analysis, machine learning, and statistical modeling. Students learn to extract insights from complex datasets and build predictive models using cutting-edge tools and techniques.</p>
+                        </div>
+                        <div class="tab-content" id="curriculum-cs">
+                            <ul>
+                                <li>Data Structures and Algorithms</li>
+                                <li>Machine Learning</li>
+                                <li>Statistical Analysis</li>
+                                <li>Big Data Technologies</li>
+                                <li>Data Visualization</li>
+                                <li>Database Management Systems</li>
+                                <li>Artificial Intelligence</li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="careers-cs">
+                            <p>Data Scientist, Machine Learning Engineer, Data Analyst, Business Intelligence Analyst, AI Specialist, Research Scientist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="program-card">
+                    <h3>Bachelor of Science in Information Technology Major in Game Development</h3>
+                    <p class="program-duration">4 Years</p>
+                    <button class="program-toggle">View Details</button>
+                    <div class="program-details">
+                        <div class="tabs">
+                            <button class="tab-btn active" data-tab="overview-it">Overview</button>
+                            <button class="tab-btn" data-tab="curriculum-it">Curriculum</button>
+                            <button class="tab-btn" data-tab="careers-it">Careers</button>
+                        </div>
+                        <div class="tab-content active" id="overview-it">
+                            <p>Focuses on creating interactive entertainment experiences through game design, programming, and digital art. Students develop skills in game engines, 3D modeling, animation, and storytelling for various gaming platforms.</p>
+                        </div>
+                        <div class="tab-content" id="curriculum-it">
+                            <ul>
+                                <li>Game Design Fundamentals</li>
+                                <li>3D Modeling and Animation</li>
+                                <li>Game Engine Programming</li>
+                                <li>Character Design</li>
+                                <li>Mobile Game Development</li>
+                                <li>Virtual Reality Development</li>
+                                <li>Game Physics and AI</li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="careers-it">
+                            <p>Game Developer, Game Designer, 3D Artist, Gameplay Programmer, Level Designer, VR/AR Developer, Game Tester</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="program-card">
+                    <h3>Bachelor of Science in Information Technology</h3>
+                    <p class="program-duration">4 Years</p>
+                    <button class="program-toggle">View Details</button>
+                    <div class="program-details">
+                        <div class="tabs">
+                            <button class="tab-btn active" data-tab="overview-bsit">Overview</button>
+                            <button class="tab-btn" data-tab="curriculum-bsit">Curriculum</button>
+                            <button class="tab-btn" data-tab="careers-bsit">Careers</button>
+                        </div>
+                        <div class="tab-content active" id="overview-bsit">
+                            <p>A comprehensive program covering the practical application of technology in business environments, emphasizing system administration, network management, web development, and IT solutions.</p>
+                        </div>
+                        <div class="tab-content" id="curriculum-bsit">
+                            <ul>
+                                <li>Web Development</li>
+                                <li>Network Administration</li>
+                                <li>Systems Integration</li>
+                                <li>IT Project Management</li>
+                                <li>Mobile Application Development</li>
+                                <li>Cloud Computing</li>
+                                <li>Cybersecurity Fundamentals</li>
+                            </ul>
+                        </div>
+                        <div class="tab-content" id="careers-bsit">
+                            <p>IT Consultant, Network Engineer, Web Developer, Systems Administrator, IT Project Manager, Cloud Solutions Architect</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty Section -->
+    <section id="faculty" class="section">
+        <div class="container">
+            <h2>Faculty Directory</h2>
+            
+            <div class="faculty-controls">
+                <input type="text" id="facultySearch" placeholder="Search by name or specialization..." class="search-input">
+            </div>
+
+            <div id="facultyGrid" class="faculty-grid">
+                <!-- Faculty cards will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Announcements Section -->
+    <section id="announcements" class="section">
+        <div class="container">
+            <h2>Announcements & Events</h2>
+            <div id="announcementBoard" class="announcement-board">
+                <!-- Announcements will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p><strong>Address:</strong> Molino Campus, Bacoor, Cavite</p>
+                    <p><strong>Phone:</strong> (046) 123-4567</p>
+                    <p><strong>Email:</strong> ccs@uphsd.edu.ph</p>
+                    <p><strong>Office Hours:</strong> Monday - Friday, 8:00 AM - 5:00 PM</p>
+                </div>
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                        <span class="error-message"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message"></span>
+                    </div>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                    <div id="formSuccess" class="success-message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 UPHSD Molino College of Computer Studies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
